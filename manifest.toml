@@ -19,7 +19,7 @@ admindoc = "https://wiki.webtrees.net"
 code = "https://github.com/fisharebest/webtrees"
 
 [integration]
-yunohost = ">= 12.1.38"
+yunohost = ">= 12.1.40"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
@@ -61,13 +61,13 @@ ram.runtime = "50M"
     [resources.apt]
     packages = [
         "mariadb-server",
-        "php8.4-mbstring",
-        "php8.4-mysql",
-        "php8.4-zip",
-        "php8.4-gd",
-        "php8.4-xml",
-        "php8.4-curl",
-        "php8.4-intl",
+        "php8.5-mbstring",
+        "php8.5-mysql",
+        "php8.5-zip",
+        "php8.5-gd",
+        "php8.5-xml",
+        "php8.5-curl",
+        "php8.5-intl",
         "mailutils",
     ]
 
